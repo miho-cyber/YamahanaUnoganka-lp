@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>山鼻うの眼科｜札幌市中央区 南19条西8丁目</title>
+<style>
+/* === Reset & Variables === */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --navy:      #1A3A5C;
+  --blue:      #3A8DBF;
+  --sky:       #6BB8D9;
+  --mint:      #6BBFA8;
+  --light-bg:  #F4F8FC;
+  --white:     #FFFFFF;
+  --text-dark: #1E2D3D;
+  --text-mid:  #4A5D70;
+  --text-light:#7A90A4;
+  --border:    #D0E3F0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: "Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic Medium","Meiryo",sans-serif;
+  color: var(--text-dark);
+  background: var(--white);
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; text-decoration: none; }
+
+/* === Header === */
+header {
+  background: var(--sky);
+  color: var(--white);
+  padding: 10px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+}
+
+.header-clinic-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--white);
+}
+
+.header-address {
+  font-size: 0.72rem;
+  color: rgba(255,255,255,0.85);
+  margin-top: 2px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.header-phone {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  background: transparent;
+  border: 1.5px solid rgba(255,255,255,0.7);
+  border-radius: 4px;
+  padding: 7px 16px;
+  white-space: nowrap;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+.header-phone-label {
+  font-size: 0.62rem;
+  color: rgba(255,255,255,0.9);
+  letter-spacing: 0.08em;
+}
+
+.header-phone-number {
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.2);
+}
+
+.header-btn-reserve {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--mint);
+  color: var(--white);
+  font-size: 1.15rem;
+  font-weight: 700;
+  padding: 16px 28px;
+  border-radius: 4px;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.header-btn-top {
+  display: inline-block;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.6);
+  color: rgba(255,255,255,0.9);
+  font-size: 0.75rem;
+  padding: 7px 14px;
+  border-radius: 4px;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+/* === Hero === */
+.hero {
+  background-color: #c8a97e;
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(0,0,0,0.03) 0px, rgba(0,0,0,0.03) 1px,
+    transparent 1px, transparent 12px
+  ),
+  repeating-linear-gradient(
+    180deg,
+    rgba(255,255,255,0.06) 0px, rgba(255,255,255,0.06) 1px,
+    transparent 1px, transparent 8px
+  );
+  position: relative;
+  overflow: hidden;
+  padding: 48px 64px;
+  box-shadow: inset 0 0 30px rgba(100,60,20,0.35);
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(160,100,40,0.45) 0%, transparent 28px),
+    linear-gradient(to left,  rgba(160,100,40,0.45) 0%, transparent 28px),
+    linear-gradient(to bottom, rgba(160,100,40,0.45) 0%, transparent 28px),
+    linear-gradient(to top,   rgba(160,100,40,0.45) 0%, transparent 28px);
+  pointer-events: none;
+  z-index: 3;
+}
+
+.hero-img {
+  width: 100%;
+  height: 340px;
+  display: block;
+  object-fit: cover;
+  object-position: center 60%;
+  filter: contrast(1.2) saturate(1.2) brightness(1.02);
+  image-rendering: auto;
+  border-radius: 4px;
+  box-shadow: 0 4px 24px rgba(80,40,10,0.4);
+  position: relative;
+  z-index: 1;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: none;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  right: 8%;
+  bottom: 10%;
+  width: 160px;
+  height: 160px;
+  opacity: 0.1;
+  background:
+    radial-gradient(circle at 50% 50%, white 8%, transparent 9%),
+    radial-gradient(circle at 50% 50%, transparent 22%, white 23%, white 25%, transparent 26%),
+    radial-gradient(circle at 50% 50%, transparent 42%, white 43%, white 45%, transparent 46%);
+  border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.6);
+}
+
+.hero-content {
+  position: absolute;
+  inset: 48px 64px;
+  z-index: 4;
+  padding: 24px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.hero-clinic-jp {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 600;
+  color: var(--white);
+  letter-spacing: 0.15em;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.35);
+  font-family: "Yu Mincho", "YuMincho", "Hiragino Mincho ProN", "Hiragino Mincho Pro", "游明朝", serif;
+}
+
+.hero-eyebrow {
+  font-size: clamp(0.8rem, 1.6vw, 1rem);
+  letter-spacing: 0.22em;
+  color: rgba(255,255,255,0.90);
+  margin-top: 8px;
+  font-weight: 400;
+  text-shadow: 0 1px 6px rgba(0,0,0,0.25);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.hero-eyebrow::before { display: none; }
+
+.hero-title {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 600;
+  color: var(--white);
+  line-height: 1.4;
+  letter-spacing: 0.08em;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.35);
+  margin-top: auto;
+  font-family: "Yu Mincho", "YuMincho", "Hiragino Mincho ProN", "Hiragino Mincho Pro", "游明朝", serif;
+}
+
+.hero-title strong {
+  display: inline;
+  font-weight: 600;
+}
+
+.hero-desc {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.78);
+  line-height: 1.95;
+  border-left: 2px solid var(--sky);
+  padding-left: 16px;
+  margin-bottom: 36px;
+}
+
+.btn-primary {
+  display: inline-block;
+  background: var(--mint);
+  color: var(--white);
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 14px 28px;
+  border-radius: 4px;
+  letter-spacing: 0.06em;
+  box-shadow: 0 4px 16px rgba(107,191,168,0.45);
+  margin-right: 12px;
+  margin-bottom: 10px;
+}
+
+.btn-secondary {
+  display: inline-block;
+  background: transparent;
+  color: var(--white);
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 13px 26px;
+  border-radius: 4px;
+  border: 1.5px solid rgba(255,255,255,0.55);
+  letter-spacing: 0.06em;
+  margin-bottom: 10px;
+}
+
+/* === Divider === */
+.divider {
+  height: 4px;
+  background: linear-gradient(90deg, var(--navy), var(--sky), var(--mint));
+}
+
+/* === Section commons === */
+.section-inner {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.section-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.22em;
+  color: var(--blue);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section-label::after {
+  content: '';
+  display: inline-block;
+  width: 28px;
+  height: 1px;
+  background: var(--blue);
+}
+
+.section-heading {
+  font-size: clamp(1.2rem, 3vw, 1.7rem);
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.4;
+  margin-bottom: 20px;
+  letter-spacing: 0.04em;
+}
+
+/* === Worry === */
+.worry-section .section-label { margin-bottom: 6px; }
+.worry-section .section-heading { margin-bottom: 14px; font-size: clamp(1.45rem, 4vw, 1.65rem); }
+
+.worry-section {
+  background: var(--light-bg);
+  padding: 30px 24px;
+}
+
+.worry-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  align-items: stretch;
+  margin-top: 10px;
+}
+
+.worry-image-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.worry-image-wrap img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 6px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.worry-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 9px;
+}
+
+.worry-card {
+  background: var(--white);
+  border-radius: 6px;
+  padding: 8px 13px;
+  border-left: 3px solid var(--sky);
+  box-shadow: 0 2px 8px rgba(58,141,191,0.07);
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.worry-icon {
+  flex-shrink: 0;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--sky), var(--blue));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.62rem;
+  line-height: 1;
+}
+
+.worry-card p {
+  font-size: 0.92rem;
+  color: var(--text-dark);
+  line-height: 1.52;
+  font-weight: 500;
+}
+
+.worry-note {
+  margin-top: 14px;
+  background: linear-gradient(135deg, var(--sky) 0%, var(--mint) 100%);
+  color: var(--white);
+  border-radius: 7px;
+  padding: 11px 20px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(107,184,217,0.3);
+}
+
+.worry-note p {
+  font-size: 1rem;
+  line-height: 1.65;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.worry-note strong { color: var(--sky); }
+
+@media (min-width: 768px) {
+  .worry-grid {
+    gap: 3px;
+  }
+  .worry-card {
+    padding: 3px 8px;
+    gap: 5px;
+    border-left-width: 2px;
+    border-radius: 4px;
+    box-shadow: none;
+  }
+  .worry-card p {
+    font-size: 0.74rem;
+    line-height: 1.3;
+  }
+  .worry-icon {
+    width: 11px;
+    height: 11px;
+    font-size: 0.48rem;
+    flex-shrink: 0;
+  }
+}
+
+/* === Treatment === */
+.treatment-section {
+  background: var(--white);
+  padding: 60px 24px;
+}
+
+.treatment-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.treatment-card {
+  background: var(--light-bg);
+  border-radius: 10px;
+  padding: 24px 20px;
+  border-top: 3px solid var(--sky);
+  transition: box-shadow 0.2s;
+}
+
+.treatment-card:hover {
+  box-shadow: 0 4px 18px rgba(58,141,191,0.13);
+}
+
+.treatment-icon {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+.treatment-card h3 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.treatment-card p {
+  font-size: 0.82rem;
+  color: var(--text-mid);
+  line-height: 1.7;
+}
+
+.treatment-link {
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 600;
+}
+
+/* === About === */
+.about-section { background: var(--white); padding: 80px 24px; }
+
+.about-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.about-text p {
+  font-size: 0.95rem;
+  color: var(--text-mid);
+  line-height: 2;
+  margin-bottom: 16px;
+}
+
+.about-feature-list { display: flex; flex-direction: column; gap: 14px; }
+
+.about-feature {
+  background: var(--light-bg);
+  border-radius: 6px;
+  padding: 18px 20px;
+  border-top: 2px solid var(--mint);
+}
+
+.about-feature h3 {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 6px;
+}
+
+.about-feature p {
+  font-size: 0.82rem;
+  color: var(--text-mid);
+  line-height: 1.7;
+}
+
+/* === Access === */
+.access-section { background: var(--light-bg); padding: 80px 24px; }
+
+.access-body {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.hours-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+}
+
+.hours-table th {
+  background: var(--navy);
+  color: var(--white);
+  padding: 13px 16px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.hours-table td {
+  padding: 13px 16px;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+
+.hours-table tbody tr:nth-child(even) { background: rgba(58,141,191,0.04); }
+.col-time { text-align: left; font-weight: 600; color: var(--navy); }
+.circle-o { color: var(--mint); font-weight: 700; font-size: 1.1rem; }
+.circle-x { color: #C0CDD8; }
+
+.hours-note {
+  margin-top: 14px;
+  font-size: 0.88rem;
+  color: var(--text-light);
+  line-height: 1.8;
+}
+
+.info-card {
+  background: var(--white);
+  border-radius: 10px;
+  padding: 36px 36px;
+  box-shadow: 0 4px 20px rgba(26,58,92,0.08);
+}
+
+.info-card h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 22px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+  letter-spacing: 0.06em;
+}
+
+.info-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 18px;
+  align-items: flex-start;
+}
+
+.info-label {
+  flex-shrink: 0;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--white);
+  background: var(--blue);
+  padding: 4px 10px;
+  border-radius: 3px;
+  letter-spacing: 0.06em;
+  margin-top: 2px;
+}
+
+.info-value { font-size: 1rem; color: var(--text-dark); line-height: 1.75; }
+.info-value a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+.phone-big { font-size: 1.7rem; font-weight: 700; color: var(--navy); letter-spacing: 0.06em; }
+
+/* === CTA === */
+.cta-section {
+  background: linear-gradient(135deg, var(--navy) 0%, #0E2540 100%);
+  padding: 80px 24px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-section::before {
+  content: '';
+  position: absolute;
+  top: -60px; left: -60px;
+  width: 300px; height: 300px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(107,184,217,0.12) 0%, transparent 70%);
+}
+
+.cta-inner { position: relative; z-index: 1; }
+
+.cta-title {
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  font-weight: 300;
+  color: var(--white);
+  letter-spacing: 0.08em;
+  margin-bottom: 8px;
+}
+
+.cta-title strong {
+  display: block;
+  font-weight: 700;
+  font-size: clamp(1.6rem, 4.5vw, 2.4rem);
+  color: var(--sky);
+}
+
+.cta-sub {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.65);
+  margin-bottom: 36px;
+}
+
+.cta-phone-wrap {
+  display: inline-block;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 10px;
+  padding: 28px 40px;
+  margin-bottom: 30px;
+}
+
+.cta-phone-label { font-size: 0.75rem; color: var(--sky); letter-spacing: 0.15em; margin-bottom: 6px; }
+.cta-phone { font-size: clamp(1.8rem, 5vw, 2.6rem); font-weight: 700; color: var(--white); letter-spacing: 0.08em; }
+.cta-hours { font-size: 0.78rem; color: rgba(255,255,255,0.55); margin-top: 6px; }
+
+.cta-links { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 24px; }
+
+.cta-links a {
+  border: 1.5px solid rgba(255,255,255,0.4);
+  color: rgba(255,255,255,0.8);
+  padding: 10px 24px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+}
+
+/* === Footer === */
+footer {
+  background: var(--sky);
+  color: rgba(255,255,255,0.55);
+  padding: 36px 24px 28px;
+  text-align: center;
+}
+
+.footer-inner { max-width: 860px; margin: 0 auto; }
+.footer-name { font-size: 1rem; font-weight: 600; color: rgba(255,255,255,0.85); letter-spacing: 0.08em; margin-bottom: 10px; }
+.footer-addr { font-size: 0.78rem; line-height: 1.7; margin-bottom: 14px; }
+.footer-links { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; margin-bottom: 20px; }
+.footer-links a { font-size: 0.78rem; color: var(--sky); text-decoration: underline; text-underline-offset: 3px; }
+.footer-copy { font-size: 0.7rem; border-top: 1px solid rgba(255,255,255,0.08); padding-top: 16px; }
+
+/* === Responsive === */
+@media (min-width: 721px) {
+  .worry-section { padding: 12px 24px; }
+  .worry-layout { gap: 12px; margin-top: 6px; }
+  .worry-layout { align-items: stretch; }
+  .worry-image-wrap img { width: 60%; margin: 0 auto; }
+  .worry-grid { height: 100%; align-content: space-between; }
+  .worry-grid { gap: 12px; }
+  .worry-card { padding: 4px 13px; }
+  .worry-card p { font-size: 0.92rem; line-height: 1.52; }
+  .worry-note { margin-top: 24px; padding: 8px 20px; }
+  .worry-note p { font-size: 1.05rem; }
+  .worry-section .section-label { margin-bottom: 2px; }
+  .worry-section .section-heading { margin-bottom: 6px; }
+}
+
+@media (max-width: 720px) {
+  .hero { min-height: unset; }
+  .hero-img { max-height: unset; }
+  .hero-content { padding: 24px 20px; }
+  .worry-layout { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .treatment-grid { grid-template-columns: repeat(2, 1fr); }
+  .worry-section { padding: 28px 16px; }
+  .worry-card { padding: 8px 10px; gap: 6px; }
+  .worry-card p { font-size: 0.75rem; line-height: 1.4; }
+  .worry-note { padding: 12px 16px; margin-top: 12px; }
+  .worry-note p { font-size: 1.05rem; line-height: 1.65; }
+  .about-body, .access-body { grid-template-columns: 1fr; gap: 32px; }
+  header { flex-direction: column; align-items: flex-start; }
+  .hours-table th, .hours-table td { padding: 6px 3px; font-size: 0.72rem; white-space: nowrap; }
+  .hours-table { table-layout: fixed; width: 100%; }
+  .hours-table th:first-child, .hours-table td:first-child { width: 2.8em; }
+  .cta-phone-wrap { padding: 22px 20px; }
+}
+
+@media (max-width: 480px) {
+  .hero { min-height: 80vw; }
+  .section-heading { font-size: 1.1rem; margin-bottom: 12px; }
+  .worry-layout { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .worry-grid { gap: 6px; }
+  .worry-card p { font-size: 0.72rem; }
+  .worry-note p { font-size: 1.05rem; }
+}
+
+/* カードのスマホ対応：横並びを維持しつつ画像・テキストを縮小 */
+@media (max-width: 600px) {
+  .doctor-card-img-wrap { height: clamp(80px, 22vw, 160px) !important; }
+  .doctor-card h3 { font-size: 0.78rem !important; }
+  .doctor-card p  { font-size: 0.65rem !important; margin-bottom: 10px !important; }
+  .doctor-card > div:last-child { padding: 10px 8px 14px !important; }
+  .doctor-card a  { font-size: 0.62rem !important; padding: 4px 10px !important; }
+}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <div>
+    <div class="header-clinic-name">山鼻うの眼科</div>
+    <div class="header-address">札幌市中央区南19条西8丁目1-18　山鼻ドクタータウン1F</div>
+  </div>
+  <div class="header-right">
+    <div class="header-phone">
+      <span class="header-phone-label">お電話でのご予約・お問い合わせ</span>
+      <a href="tel:011-212-1552" class="header-phone-number">☎ 011-212-1552</a>
+    </div>
+    <a href="https://ssc11.doctorqube.com/unoganka/" target="_blank" rel="noopener" class="header-btn-reserve">Web予約はこちら</a>
+    <a href="../../../" class="header-btn-top">トップページへ戻る</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <img src="images/hero.png" alt="" class="hero-img">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-clinic-jp">山鼻うの眼科</p>
+    <p class="hero-eyebrow">Yamahana Uno Eye Clinic</p>
+    <h1 class="hero-title">見える喜びを、<strong>もっと身近に。</strong></h1>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- Worry -->
+<section class="worry-section">
+  <div class="section-inner">
+    <p class="section-label">Your Concerns</p>
+    <h2 class="section-heading">こんなお悩みはありませんか？</h2>
+    <div class="worry-layout">
+      <div class="worry-grid">
+        <div class="worry-card"><p>目がかすんで見えにくい</p></div>
+        <div class="worry-card"><p>飛蚊症、病院に行くほどでも…？</p></div>
+        <div class="worry-card"><p>花粉の時期になると、目がかゆくてつらい…</p></div>
+        <div class="worry-card"><p>最近、視力が落ちた気がする…</p></div>
+        <div class="worry-card"><p>白内障、緑内障って、自分は大丈夫？</p></div>
+        <div class="worry-card"><p>目の乾燥・疲れ目がひどくて仕事がつらい…</p></div>
+      </div>
+      <div class="worry-image-wrap">
+        <img src="images/gazou01.png" alt="">
+      </div>
+    </div>
+    <div class="worry-note">
+      <p>そのお悩み、一人で抱え込まないでください。まずはお気軽にご相談ください。</p>
+    </div>
+  </div>
+</section>
+
+<!-- Treatment -->
+<section class="treatment-section">
+  <div class="section-inner">
+    <p class="section-label">Treatment</p>
+    <h2 class="section-heading">診療内容・対応疾患</h2>
+    <div class="treatment-grid">
+      <div class="treatment-card">
+        <div class="treatment-icon">🔍</div>
+        <h3>白内障・緑内障検査</h3>
+        <p>白内障は日帰り手術に対応しています。<a href="https://unoganka.com/cataract/" target="_blank" rel="noopener" class="treatment-link">詳しくはこちら</a></p>
+      </div>
+      <div class="treatment-card">
+        <div class="treatment-icon">🌸</div>
+        <h3>花粉症・アレルギー性結膜炎</h3>
+        <p>つらいかゆみをしっかりケアします。</p>
+      </div>
+      <div class="treatment-card">
+        <div class="treatment-icon">🌙</div>
+        <h3>オルソケラトロジー</h3>
+        <p>就寝中に特殊なコンタクトレンズを装用することで、日中は裸眼で過ごせる近視矯正治療です。<a href="https://unoganka.com/service/orthokeratology/" target="_blank" rel="noopener" class="treatment-link">詳しくはこちら</a></p>
+      </div>
+      <div class="treatment-card">
+        <div class="treatment-icon">👶</div>
+        <h3>小児の近視抑制点眼治療</h3>
+        <p>低濃度アトロピン点眼液を用いて、お子さまの近視の進行を抑制する治療です。早期からのケアをサポートします。<a href="https://unoganka.com/service/myopia-control/" target="_blank" rel="noopener" class="treatment-link">詳しくはこちら</a></p>
+      </div>
+      <div class="treatment-card">
+        <div class="treatment-icon">👁</div>
+        <h3>網膜・硝子体疾患</h3>
+        <p>糖尿病網膜症や加齢黄斑変性など、網膜に関わる疾患の検査・治療を行います。</p>
+      </div>
+      <div class="treatment-card">
+        <div class="treatment-icon">😊</div>
+        <h3>眼精疲労・眼瞼疾患</h3>
+        <p>デジタル機器の長時間使用による眼精疲労や、まぶたに関するお悩みにも対応します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="about-section">
+  <div class="section-inner">
+    <p class="section-label">About Us</p>
+    <h2 class="section-heading">当医院のご案内</h2>
+    <div style="display:flex;gap:clamp(10px,2.5vw,32px);flex-wrap:nowrap;margin-bottom:28px;justify-content:flex-start;width:100%;">
+      <!-- 医師のご紹介 -->
+      <a href="https://unoganka.com/doctor/" target="_blank" rel="noopener" class="doctor-card" style="width:180px;flex-shrink:0;border-radius:14px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,0.10);background:#ddeef5;display:block;text-decoration:none;cursor:pointer;">
+        <div class="doctor-card-img-wrap" style="width:100%;height:180px;overflow:hidden;position:relative;background:#ddeef5;">
+          <img src="images/gazou02.png" alt="医師のご紹介" style="width:100%;height:100%;object-fit:cover;display:block;">
+          <div style="position:absolute;bottom:0;left:0;right:0;height:52px;">
+            <svg viewBox="0 0 220 64" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="width:100%;height:100%;display:block;">
+              <path d="M0,64 L0,32 Q55,0 110,22 Q165,44 220,12 L220,64 Z" fill="#ddeef5"/>
+            </svg>
+          </div>
+        </div>
+        <div style="background:#ddeef5;padding:14px 16px 18px;text-align:center;">
+          <h3 style="font-size:0.95rem;font-weight:700;color:#1a3a5c;margin:0 0 4px;letter-spacing:0.05em;">医師のご紹介</h3>
+          <p style="font-size:0.72rem;color:#7a9bb5;letter-spacing:0.12em;margin:0 0 12px;">Doctor</p>
+          <span style="display:inline-block;border:1.5px solid #5a8fa8;border-radius:20px;padding:5px 18px;font-size:0.68rem;color:#3a6e8a;letter-spacing:0.15em;line-height:1.5;">READ<br>MORE</span>
+        </div>
+      </a>
+      <!-- ご挨拶 -->
+      <div style="flex:1;min-width:0;background:#ffffff;border-radius:4px;border:2px solid #6BB8D9;padding:22px 28px;display:flex;flex-direction:column;justify-content:center;">
+        <h3 style="font-size:1.15rem;font-weight:700;color:#1a3a5c;margin:0 0 16px;padding-left:14px;letter-spacing:0.05em;">院長ご挨拶</h3>
+        <div style="padding-left:14px;">
+          <p style="font-size:0.85rem;color:#2a4a62;line-height:1.9;margin:0 0 12px;">2020年10月、札幌市中央区に「山鼻うの眼科」を開院いたしました。</p>
+          <p style="font-size:0.85rem;color:#2a4a62;line-height:1.9;margin:0 0 12px;">札幌医科大学附属病院をはじめ、道内の主要病院やNTT東日本札幌病院での勤務を経て、白内障・緑内障・網膜硝子体疾患（糖尿病網膜症・網膜静脈閉塞症・加齢黄斑変性症など）を中心に、幅広い眼疾患の診断・治療を経験してきました。</p>
+          <p style="font-size:0.85rem;color:#2a4a62;line-height:1.9;margin:0 0 16px;">これまでの経験を活かし、何でも気軽に相談できる「かかりつけ医」として、地域の皆さまの目の健康を全力でサポートいたします。</p>
+        </div>
+        <div style="text-align:right;margin-top:2px;">
+          <p style="font-size:0.75rem;color:#4a6a82;margin:0 0 2px;letter-spacing:0.05em;">山鼻うの眼科 院長</p>
+          <p style="font-size:1rem;font-weight:700;color:#1a3a5c;letter-spacing:0.1em;">宇野 仁揮</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- コンタクトについて -->
+    <div style="display:flex;gap:clamp(10px,2.5vw,32px);flex-wrap:nowrap;margin-bottom:28px;justify-content:flex-start;width:100%;">
+      <a href="https://unoganka.com/contact-lens/" target="_blank" rel="noopener" class="doctor-card" style="width:180px;flex-shrink:0;border-radius:14px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,0.10);background:#ddeef5;display:block;text-decoration:none;cursor:pointer;">
+        <div class="doctor-card-img-wrap" style="width:100%;height:180px;overflow:hidden;position:relative;background:#ddeef5;">
+          <img src="images/gazou03.png" alt="コンタクトについて" style="width:100%;height:100%;object-fit:cover;display:block;">
+          <div style="position:absolute;bottom:0;left:0;right:0;height:52px;">
+            <svg viewBox="0 0 220 64" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="width:100%;height:100%;display:block;">
+              <path d="M0,64 L0,32 Q55,0 110,22 Q165,44 220,12 L220,64 Z" fill="#ddeef5"/>
+            </svg>
+          </div>
+        </div>
+        <div style="background:#ddeef5;padding:14px 16px 18px;text-align:center;">
+          <h3 style="font-size:0.95rem;font-weight:700;color:#1a3a5c;margin:0 0 4px;letter-spacing:0.05em;">コンタクトについて</h3>
+          <p style="font-size:0.72rem;color:#7a9bb5;letter-spacing:0.12em;margin:0 0 12px;">Contact Lens</p>
+          <span style="display:inline-block;border:1.5px solid #5a8fa8;border-radius:20px;padding:5px 18px;font-size:0.68rem;color:#3a6e8a;letter-spacing:0.15em;line-height:1.5;">READ<br>MORE</span>
+        </div>
+      </a>
+      <!-- コンタクト説明 -->
+      <div style="flex:1;min-width:0;background:#ffffff;border-radius:4px;border:2px solid #6BB8D9;padding:22px 28px;display:flex;flex-direction:column;justify-content:center;">
+        <h3 style="font-size:1.15rem;font-weight:700;color:#1a3a5c;margin:0 0 16px;padding-left:14px;letter-spacing:0.05em;">コンタクトについて</h3>
+        <div style="padding-left:14px;">
+          <p style="font-size:0.85rem;color:#2a4a62;line-height:1.9;margin:0 0 12px;">定期的な検査を受け、目の健康を保ちながら快適にコンタクトレンズをご使用いただけるよう、丁寧にサポートいたします。</p>
+          <p style="font-size:0.85rem;color:#2a4a62;line-height:1.9;margin:0 0 0;">当院におけるコンタクトレンズ販売については、いくつか注意点もございますので、詳しくは<a href="https://unoganka.com/" target="_blank" rel="noopener" style="color:#E87A2D;font-weight:700;text-decoration:underline;">公式HP</a>をご覧ください。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 初診の方へ -->
+    <div style="display:flex;gap:clamp(10px,2.5vw,32px);flex-wrap:nowrap;margin-bottom:28px;justify-content:flex-start;width:100%;">
+      <a href="https://unoganka.com/medicalinformation/" target="_blank" rel="noopener" class="doctor-card" style="width:180px;flex-shrink:0;border-radius:14px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,0.10);background:#ddeef5;display:block;text-decoration:none;cursor:pointer;">
+        <div class="doctor-card-img-wrap" style="width:100%;height:180px;overflow:hidden;position:relative;background:#ddeef5;">
+          <img src="images/gazou04.png" alt="初診の方へ" style="width:100%;height:100%;object-fit:cover;display:block;">
+          <div style="position:absolute;bottom:0;left:0;right:0;height:52px;">
+            <svg viewBox="0 0 220 64" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="width:100%;height:100%;display:block;">
+              <path d="M0,64 L0,32 Q55,0 110,22 Q165,44 220,12 L220,64 Z" fill="#ddeef5"/>
+            </svg>
+          </div>
+        </div>
+        <div style="background:#ddeef5;padding:14px 16px 18px;text-align:center;">
+          <h3 style="font-size:0.95rem;font-weight:700;color:#1a3a5c;margin:0 0 4px;letter-spacing:0.05em;">初診の方へ</h3>
+          <p style="font-size:0.72rem;color:#7a9bb5;letter-spacing:0.12em;margin:0 0 12px;">First Visit</p>
+          <span style="display:inline-block;border:1.5px solid #5a8fa8;border-radius:20px;padding:5px 18px;font-size:0.68rem;color:#3a6e8a;letter-spacing:0.15em;line-height:1.5;">READ<br>MORE</span>
+        </div>
+      </a>
+      <!-- 初診説明 -->
+      <div style="flex:1;min-width:0;background:#ffffff;border-radius:4px;border:2px solid #6BB8D9;padding:22px 28px;display:flex;flex-direction:column;justify-content:center;">
+        <h3 style="font-size:1.15rem;font-weight:700;color:#1a3a5c;margin:0 0 16px;padding-left:14px;letter-spacing:0.05em;">初診の方へ</h3>
+        <div style="padding-left:14px;">
+          <p style="font-size:0.85rem;color:#2a4a62;line-height:1.9;margin:0 0 12px;">はじめてご来院の方も、どうぞお気軽にお越しください。</p>
+          <p style="font-size:0.85rem;color:#2a4a62;line-height:1.9;margin:0 0 12px;">当院は予約優先制です。（予約時間は検査が開始となる時間の目安です。）初めて受診される方も、Web予約またはお電話にて予約が可能となっております。</p>
+          <p style="font-size:0.85rem;color:#2a4a62;line-height:1.9;margin:0 0 12px;">受付では保険証のご提示をお願いいたします。</p>
+          <p style="font-size:0.85rem;color:#2a4a62;line-height:1.9;margin:0 0 0;">その他、注意点等ございますので、詳しくは<a href="https://unoganka.com/" target="_blank" rel="noopener" style="color:#E87A2D;font-weight:700;text-decoration:underline;">公式HP</a>のご確認をお願い致します。</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Map -->
+<section style="background: var(--white); padding: 80px 24px;">
+  <div class="section-inner">
+    <p class="section-label">Access &amp; Hours</p>
+    <h2 class="section-heading">診療時間・アクセス</h2>
+    <div style="margin-bottom:32px;">
+      <table class="hours-table">
+        <thead>
+          <tr>
+            <th>時間帯</th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th>土</th><th>日・祝</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="col-time">午前</td>
+            <td><span class="circle-o">○</span></td>
+            <td><span class="circle-o">○</span></td>
+            <td><span style="color:var(--blue);font-weight:700;">手術</span></td>
+            <td><span class="circle-o">○</span></td>
+            <td><span class="circle-o">○</span></td>
+            <td><span class="circle-o">○</span></td>
+            <td><span class="circle-x">×</span></td>
+          </tr>
+          <tr>
+            <td class="col-time">午後</td>
+            <td><span class="circle-o">○</span></td>
+            <td><span class="circle-o">○</span></td>
+            <td><span class="circle-x">×</span></td>
+            <td><span class="circle-o">○</span>※</td>
+            <td><span style="color:var(--blue);font-weight:700;">手術</span></td>
+            <td><span class="circle-x">×</span></td>
+            <td><span class="circle-x">×</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="hours-note">午前 9:00〜12:00　／　午後 14:00〜18:00<br>※ 休診日：水曜午後・土曜午後・日曜・祝日<br>※ 受付は診療時間終了の30分前までです。<br>※ 木曜午後の診療は18:30まで（受付18:00まで）。<br>※ 水曜午前・金曜午後は手術のため一般外来診療はありません。</p>
+    </div>
+    <p style="font-size:0.95rem;color:var(--text-mid);margin-bottom:24px;">〒064-0819　札幌市中央区南19条西8丁目1-18　山鼻ドクタータウン1F</p>
+    <div style="width:100%;border-radius:10px;overflow:hidden;box-shadow:0 4px 20px rgba(26,58,92,0.10);">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2916.326297346509!2d141.3483721!3d43.034565699999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5f0b2bfce9f08da7%3A0x35174c6f9ad2f477!2z5bGx6by744GG44Gu55y856eR!5e0!3m2!1sja!2sjp!4v1785993173043!5m2!1sja!2sjp"
+        width="100%"
+        height="420"
+        style="border:0;display:block;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin">
+      </iframe>
+    </div>
+    <p style="font-size:0.82rem;color:var(--text-light);margin-top:14px;">市電 山鼻19条 停留所下車 徒歩3分　／　無料駐車場あり</p>
+  </div>
+</section>
+
+<!-- Access & Hours -->
+<section class="access-section">
+  <div class="section-inner">
+    <div class="access-body">
+      <div class="info-card">
+        <h3>クリニック情報</h3>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:0 24px;">
+          <div>
+            <div class="info-row"><span class="info-label">医院名</span><span class="info-value">山鼻うの眼科</span></div>
+            <div class="info-row"><span class="info-label">院長</span><span class="info-value">宇野 仁揮</span></div>
+            <div class="info-row"><span class="info-label">住所</span><span class="info-value">〒064-0819<br>札幌市中央区南19条西8丁目1-18<br>山鼻ドクタータウン1F</span></div>
+          </div>
+          <div>
+            <div class="info-row">
+              <span class="info-label">電話</span>
+              <span class="info-value"><a href="tel:011-212-1552" class="phone-big">011-212-1552</a></span>
+            </div>
+            <div class="info-row"><span class="info-label">休診日</span><span class="info-value">水曜午後・土曜午後・日曜・祝日</span></div>
+            <div class="info-row"><span class="info-label">公式HP</span><span class="info-value"><a href="https://unoganka.com/" target="_blank" rel="noopener">https://unoganka.com/</a></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-inner">
+    <p class="footer-name">山鼻うの眼科</p>
+    <p class="footer-addr">〒064-0819 札幌市中央区南19条西8丁目1-18 山鼻ドクタータウン1F<br>TEL: 011-212-1552　院長：宇野 仁揮</p>
+    <div class="footer-links">
+      <a href="https://unoganka.com/" target="_blank" rel="noopener">公式サイト</a>
+      <a href="../../../">トップページへ戻る</a>
+    </div>
+    <p class="footer-copy">&copy; 山鼻うの眼科 All Rights Reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
